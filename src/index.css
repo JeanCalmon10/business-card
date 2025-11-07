@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background-color: #23252C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card-container {
+    width: 317px;
+    background-color: #1A1B21;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.info-photo {
+    width: 100%;
+    display: block;
+}
+
+.container-info {
+    padding: 21px 0;
+}
+
+.info-name {
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 9px;
+}
+
+.info-job-title {
+    color: #F3BF99;
+    font-size: 13px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 9px;
+}
+
+.info-website {
+    color: #F5F5F5;
+    font-size: 10px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.info-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 17px;
+}
+
+.info-buttons button {
+    width: 115px;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.info-email-button {
+    background-color: #FFFFFF;
+    color: #374151;
+}
+
+.info-linkedin-button {
+    background-color: #5093E2; 
+    color: #FFFFFF;
+}
+
+.info-buttons a {
+    text-decoration: none;
+}
+
+.container-about {
+    padding: 0 35px; 
+    margin-bottom: 12px;
+}
+
+.container-interests {
+    padding: 0 35px; 
+}
+
+.about-title, .interests-title {
+    color: #F5F5F5; 
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.about-text, .interests-text {
+    color: #DCDCDC; 
+    font-size: 10px;
+    line-height: 150%; 
+}
+
+footer {
+    background-color: #161619; 
+    padding: 20px 0; 
+    margin-top: 24px; 
+}
+  
+.container-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px; 
+}
+  
+.footer-icon {
+    color: #918E9B; 
+    font-size: 25px; 
+}
+  
+.footer-icon:hover {
+    color: #FFFFFF; 
+}
