@@ -4,8 +4,6 @@ This is a simple digital business card project built as a single-page React appl
 
 This project was bootstrapped with Vite and uses Bun as the package manager.
 
-![Digital Business Card Preview](image_175c09.png)
-*(Note: Remember to replace `image_175c09.png` with the actual path to the screenshot you add to the repository).*
 
 ---
 
